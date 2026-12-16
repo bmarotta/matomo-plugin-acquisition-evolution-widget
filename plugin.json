@@ -1,6 +1,6 @@
 {
   "name": "AcquisitionEvolutionWidget",
-  "description": "Adds the \"Channel Types over Time\" dashboard widget: the Acquisition > Overview \"Evolution over the period\" graph.",
+  "description": "Adds the \"Channel types over time\" dashboard widget: the Acquisition > Overview \"Evolution over the period\" graph.",
   "version": "1.0.0",
   "theme": false,
   "require": {
