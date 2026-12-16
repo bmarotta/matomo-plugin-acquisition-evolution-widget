@@ -1,6 +1,6 @@
 {
   "name": "AcquisitionEvolutionWidget",
-  "description": "Makes the Acquisition > Overview \"Evolution over the period\" graph available as a dashboard widget.",
+  "description": "Adds the \"Channel Types over Time\" dashboard widget: the Acquisition > Overview \"Evolution over the period\" graph.",
   "version": "1.0.0",
   "theme": false,
   "require": {
@@ -17,6 +17,12 @@
     "source": "https://github.com/bmarotta/matomo-plugin-acquisition-evolution-widget"
   },
   "license": "GPL-3.0+",
-  "keywords": ["acquisition", "referrers", "evolution", "dashboard", "widget"],
+  "keywords": [
+    "acquisition",
+    "referrers",
+    "evolution",
+    "dashboard",
+    "widget"
+  ],
   "category": "customisation"
 }
