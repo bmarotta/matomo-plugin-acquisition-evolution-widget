@@ -1,0 +1,22 @@
+{
+  "name": "AcquisitionEvolutionWidget",
+  "description": "Makes the Acquisition > Overview \"Evolution over the period\" graph available as a dashboard widget.",
+  "version": "1.0.0",
+  "theme": false,
+  "require": {
+    "matomo": ">=6.0.0,<7.0.0-b1"
+  },
+  "authors": [
+    {
+      "name": "Bruno Marotta"
+    }
+  ],
+  "homepage": "https://github.com/bmarotta/matomo-plugin-acquisition-evolution-widget",
+  "support": {
+    "issues": "https://github.com/bmarotta/matomo-plugin-acquisition-evolution-widget/issues",
+    "source": "https://github.com/bmarotta/matomo-plugin-acquisition-evolution-widget"
+  },
+  "license": "GPL-3.0+",
+  "keywords": ["acquisition", "referrers", "evolution", "dashboard", "widget"],
+  "category": "customisation"
+}
